@@ -9,12 +9,13 @@ $packageArgs = @{
         0, # success
         3010 # success, restart required
     )
-    url           = 'https://github.com/github/app/releases/download/v1.5.0/GitHub-Copilot-windows-x64.msi'
-    checksum      = '2b1ebdf80ea93034764095916732bbb2d782eab8dd5191a78958252f7d1b6544'
+    url           = 'https://github.com/github/app/releases/download/v1.6.0/GitHub-Copilot-windows-x64.msi'
+    checksum      = 'bae27472e947e97cb0adcf1c5dfae98a6e0a59511319c5f29b0c100e27b407c1'
     checksumType  = "sha256"
   }
 
 Install-ChocolateyPackage @packageArgs
+
 
 
 
